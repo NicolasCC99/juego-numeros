@@ -1,0 +1,18 @@
+<div class="container">
+  <h1>🎲 Juego de Números Aleatorios</h1>
+
+  <div class="game-area">
+    <div class="numero-display" [class.ganador]="haGanado">{{ numeroActual }}</div>
+    <p class="mensaje">{{ mensaje }}</p>
+
+    <button (click)="generarNumero()" class="btn-jugar">
+      Generar Nuevo Número
+    </button>
+
+    <div class="intentos">
+      Intentos: {{ intentos }}
+    </div>
+  </div>
+
+  <a routerLink="/home" class="btn-secondary">← Volver al Inicio</a>
+</div>

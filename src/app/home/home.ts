@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
-import { ContadorComponent } from '../contador/contador';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [ContadorComponent],
+  imports: [RouterLink],
   template: `
     <div class="container">
       <h1>{{ title }}</h1>
